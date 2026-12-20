@@ -41,7 +41,7 @@
   },
   "dependencies": {
     "@dnuzi/baileys": "^0.2.3",
-    "express": "^4.19.2",
+    "express": "^5.3.0",
     "ffmpeg-static": "^5.2.0",
     "ffprobe-static": "^3.1.0",
     "mongoose": "^8.0.0",
