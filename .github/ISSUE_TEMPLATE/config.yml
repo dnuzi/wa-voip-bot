@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: GitHub Discussions
+    url: https://github.com/dnuzi/wa-voip-bot/discussions
+    about: Ask questions and share setups with the community.
+  - name: "@dnuzi/baileys"
+    url: https://github.com/dnuzi/baileys
+    about: The zero-dependency WhatsApp Web & VoIP library powering this bot.

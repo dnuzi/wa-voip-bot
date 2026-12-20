@@ -1,0 +1,9 @@
+node_modules/
+session/
+recordings/
+tmp/
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db

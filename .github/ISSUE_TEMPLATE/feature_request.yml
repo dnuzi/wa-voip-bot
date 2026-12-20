@@ -1,0 +1,17 @@
+name: Feature Request
+description: Suggest a new VoIP feature or command
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: "Feature description"
+    validations:
+      required: true
+  - type: textarea
+    id: usecase
+    attributes:
+      label: "Use case / proposed command"
+    validations:
+      required: true
