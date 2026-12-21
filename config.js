@@ -33,7 +33,7 @@ export default {
     // ---------- Database ----------
     // Set MONGODB_URI as an environment variable (recommended),
     // or paste your connection string below.
-    mongodbUri: process.env.MONGODB_URI || 'mongodb+srv://danuz_movanest:danuz_movanest@cluster0.3pm9uqz.mongodb.net/',
+    mongodbUri: process.env.MONGODB_URI || 'mongodb+srv://dddddddddd.mongodb.net/',
     mongodbDb: process.env.MONGODB_DB || 'test_call',
     sessionId: process.env.SESSION_ID || 'main',
 
